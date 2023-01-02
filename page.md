@@ -1,1 +1,0 @@
-* [DB](https://github.com/OJKSmITh/project1/wiki/DB)
