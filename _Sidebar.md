@@ -4,7 +4,7 @@
 ### Project
 * [DB설계](https://github.com/OJKSmITh/project1/wiki/DB)
 * [기본사항](https://github.com/OJKSmITh/project1/wiki/%EA%B8%B0%EB%B3%B8%EC%82%AC%ED%95%AD)
-* [이슈&해결]()
+* [이슈&해결](https://github.com/OJKSmITh/project1/wiki/%EC%9D%B4%EC%8A%88-&-%ED%95%B4%EA%B2%B0)
 * [페이지 디자인]()
 
 ### Daily Log
